@@ -24,7 +24,7 @@
 
   <main>
     <h1>Política de Privacidade do IFH <span class="destaque">Meet</span></h1>
-    <p class="subtitulo">Última atualização: 24 de dezembro de 2026.</p>
+    <p class="subtitulo">Última atualização: 30 de dezembro de 2026.</p>
 
     <p>Esta política explica quais dados o IFH Meet usa, para quê, onde eles ficam e como pedir a exclusão. O IFH Meet é um aplicativo de uso interno do Instituto Felipe Hurtado (o "Instituto"), que é o responsável pelos dados tratados nele.</p>
 
@@ -51,7 +51,7 @@
       <li><strong>No computador da pessoa:</strong> os acessos concedidos pelo Google ficam guardados cifrados e não são gravados no servidor do Instituto. A gravação, a transcrição e o resumo também ficam cifrados, pelo prazo do item 6.</li>
       <li><strong>No Google Drive:</strong> o que a pessoa escolher salvar (vídeo, resumo e transcrição) vai para a pasta que ela indicar.</li>
       <li><strong>No Obsidian da pessoa:</strong> se ela usa o Obsidian no computador, o resumo também pode virar uma nota nele. Dá para desligar no menu do aplicativo.</li>
-      <li><strong>No servidor do Instituto:</strong> ficam o identificador da conta, o e-mail, o perfil da pessoa no aplicativo e o registro dos acessos. Da reunião que foi salva no Drive, ficam também os dados dela (nome, tipo, horário e, em vendas, o lead e o funil), o resumo e a identificação dos arquivos no Drive. O áudio, o vídeo e a transcrição não ficam nele. O banco de dados fica no Supabase, em São Paulo, com cópias diárias cifradas guardadas no Google Drive do Instituto.</li>
+      <li><strong>No servidor do Instituto:</strong> ficam o identificador da conta, o e-mail, o perfil da pessoa no aplicativo e o registro dos acessos. Da reunião que foi salva no Drive, ficam também os dados dela (nome, tipo, horário e, em vendas, o lead e o funil), o resumo, a transcrição, pelo prazo do item 6, e a identificação dos arquivos no Drive. O áudio e o vídeo não ficam nele. O banco de dados fica no Supabase, em São Paulo, com cópias diárias cifradas guardadas no Google Drive do Instituto. Essas cópias não levam a transcrição.</li>
     </ul>
 
     <h2>4. Conteúdo das reuniões</h2>
@@ -66,7 +66,15 @@
     <p>Quando a chave de acesso a esses serviços é a do Instituto, o envio passa por um repasse na Cloudflare, que não guarda o conteúdo. Esses envios são feitos pelas interfaces de programação (APIs) desses fornecedores. Pelos termos de uso da OpenAI e da Anthropic, esses dados não são usados para treinar os modelos delas; na Deepgram, o aplicativo pede em todo envio que os dados fiquem fora do programa de melhoria de modelos.</p>
     <p>O nome da pessoa no aplicativo vai junto com o texto, para dizer quem falou. Durante a gravação, o aplicativo lê na janela da reunião o nome de quem está falando, quando a plataforma mostra, para identificar as falas. Esses nomes vão junto com o texto ao serviço de inteligência artificial. O identificador e a foto da Conta Google não são enviados. No evento da agenda, o participante sem nome cadastrado aparece pelo e-mail.</p>
 
-    <h2>5. Compartilhamento</h2>
+    <h2>5. Quem vê e compartilhamento</h2>
+    <p>Dentro do Instituto, a reunião salva, com o resumo e a transcrição, pode ser vista por:</p>
+    <ul>
+      <li>quem gravou e as pessoas da equipe marcadas como participantes;</li>
+      <li>os administradores do IFH Meet, em todas as reuniões;</li>
+      <li>o gestor do setor, nas reuniões do setor dele, menos as conversas 1:1, os feedbacks e as entrevistas;</li>
+      <li>o RH, nas conversas 1:1, nos feedbacks e nas entrevistas.</li>
+    </ul>
+    <p>Os administradores também veem os números de uso, como quantidade e duração das reuniões, tempo de fala e custo. Cada resumo ou transcrição aberta no painel fica registrada, com quem abriu e quando.</p>
     <p>O Instituto não vende dados, não os usa para publicidade e só envia dados da Conta Google aos serviços do item 4, para responder à própria pessoa, quando ela liga a leitura do Google. Eles também não são usados para treinar modelos de inteligência artificial.</p>
     <p>O uso e a transferência, para qualquer outro aplicativo, de informações recebidas das APIs do Google seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</p>
 
@@ -74,7 +82,7 @@
     <ul>
       <li><strong>No computador:</strong> a reunião já salva no Drive é apagada 24 horas depois do início da gravação. A que ainda não foi salva fica até 7 dias; depois disso, o aplicativo tenta enviá-la de novo antes de apagar, e ela pode ficar até 30 dias, ou um pouco mais se o aplicativo ficar fechado nesse período. A limpeza acontece com o aplicativo aberto.</li>
       <li><strong>No Google Drive:</strong> o aplicativo não apaga nada. Os arquivos ficam até alguém com acesso à pasta apagar.</li>
-      <li><strong>No servidor do Instituto:</strong> os dados de identificação ficam enquanto a pessoa fizer parte da equipe e usar o aplicativo. Quando ela sai, o perfil é desativado e deixa de dar acesso. Os dados e o resumo das reuniões ficam até o Instituto apagar.</li>
+      <li><strong>No servidor do Instituto:</strong> os dados de identificação ficam enquanto a pessoa fizer parte da equipe e usar o aplicativo. Quando ela sai, o perfil é desativado e deixa de dar acesso. Os dados e o resumo das reuniões ficam até o Instituto apagar. O texto da transcrição sai do servidor no prazo definido pelo Instituto, hoje 60 dias depois de salvo; ficam só os números, como o tempo de fala.</li>
     </ul>
 
     <h2>7. Segurança</h2>
